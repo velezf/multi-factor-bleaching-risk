@@ -1,7 +1,7 @@
 [project]
 name = "multi-factor-bleaching-risk"
 version = "0.1.0"
-description = "Add your description here"
+description = "Design document, literature map, and methodology for a planned multi-factor coral bleaching risk score — future work extending the temperature-only NOAA CRW baseline."
 requires-python = ">=3.11"
 dependencies = [
     "ipykernel>=7.2.0",
